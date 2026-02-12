@@ -1,0 +1,17 @@
+{
+  "name": "F&B Entregador",
+  "short_name": "Entregas",
+  "description": "Painel de entregas em tempo real F&B Burguer",
+  "start_url": "/entregador.html",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#ff9800",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1048/1048329.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
